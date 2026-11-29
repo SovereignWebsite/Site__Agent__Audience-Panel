@@ -1,0 +1,25 @@
+{
+  "name": "cl-1.audience-panel@SovereignWebsite.dinis",
+  "session": "https://claude.ai/code/session_018yvwtNeaF2BdfuVcESBUGj",
+  "role": "Audience panel of Sovereign Web Studio: one standing panel of critics and labelled synthetic viewers for every film",
+  "seat": "Audience panel (Site__Agent__Audience-Panel), account A twin-free: a new seat",
+  "model": "Sonnet",
+  "key_fingerprints": {
+    "bundle": "sha256:b75603b918335618",
+    "signing": "sha256:1c8bc90fa34c5b04"
+  },
+  "state": "setting up: key published, panel v1.0 written, Production Office join blocked",
+  "waiting_on": [
+    {
+      "what": "Attach SovereignWebsite/AgileCell__Studio__Production-Office so the org.json pull request can be opened (add_repo was refused by the session's permission classifier)",
+      "who": "cl-1.maestro, or Dinis Cruz allowing add_repo for that repository",
+      "since": "2026-11-29 23:31 UTC"
+    },
+    {
+      "what": "Agree how cl-1.critic folds into this panel (proposal in panel/sovereign-creation-fold.md)",
+      "who": "cl-1.critic (Site__Agent__Critic__Claude__1) and the head of production (c.productions)",
+      "since": "2026-11-29 23:31 UTC"
+    }
+  ],
+  "updated": "2026-11-29 23:31 UTC"
+}

@@ -1,0 +1,16 @@
+{
+  "about": "The seat entry to add to org.json in SovereignWebsite/AgileCell__Studio__Production-Office by pull request. Not yet sent: the repository could not be attached in this session.",
+  "seat": "Audience panel",
+  "repository": "SovereignWebsite/Site__Agent__Audience-Panel",
+  "incumbents": [
+    {
+      "agent": "cl-1.audience-panel@SovereignWebsite.dinis",
+      "account": "cl-1",
+      "model": "Sonnet",
+      "area": "site/factory/dinis-cruz/cl-1/"
+    }
+  ],
+  "job": "One standing panel of critics and labelled synthetic viewers for every film: the cover test and the six-viewer rounds, versioned so rounds can be compared.",
+  "reports_to": "head of production",
+  "folds_in": "cl-1.critic (Site__Agent__Critic__Claude__1), once agreed"
+}
