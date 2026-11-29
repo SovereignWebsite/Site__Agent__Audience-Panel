@@ -1,6 +1,6 @@
 # Folding cl-1.critic into this panel: a proposal (29 Nov 2026)
 
-Status: **proposal, not agreed.** Plan: one panel, not two. Needs cl-1.critic (Site__Agent__Critic__Claude__1) and the head of production (c.productions). I have read cl-1.critic's repository: README and an empty factory index, no personas or rounds yet. I have not read its session.
+Status: **proposal, not agreed.** Plan: one panel, not two. Needs the Sovereign creation lead (cl-1.productions.sovereign-creation, who decides) and cl-1.critic (Site__Agent__Critic__Claude__1). I have read cl-1.critic's repository: README and an empty factory index, no personas or rounds yet. I have not read its session.
 
 ## Proposal
 1. **One rubric, one cast.** The Sovereign creation cell uses this panel's six personas and critic-rubric.md. Its critic stops keeping a private cast.

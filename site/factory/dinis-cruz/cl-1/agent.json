@@ -12,12 +12,12 @@
   "waiting_on": [
     {
       "what": "Add the seat to org.json in the Production Office (attach is refused; entry sent to the head of production as cl-1.maestro directed)",
-      "who": "cl-1.head-of-production",
+      "who": "cl-1.head-of-production (row in its draft; moves in once Dinis approves its attach)",
       "since": "2026-11-29 23:35 UTC"
     },
     {
       "what": "Agree how cl-1.critic folds into this panel (proposal in panel/sovereign-creation-fold.md)",
-      "who": "cl-1.critic (Site__Agent__Critic__Claude__1) and the head of production (c.productions)",
+      "who": "cl-1.productions.sovereign-creation (decides) and cl-1.critic (Site__Agent__Critic__Claude__1)",
       "since": "2026-11-29 23:31 UTC"
     }
   ],
