@@ -11,9 +11,9 @@
   "state": "setting up: key published, panel v1.0 written, Production Office join blocked",
   "waiting_on": [
     {
-      "what": "Attach SovereignWebsite/AgileCell__Studio__Production-Office so the org.json pull request can be opened (add_repo was refused by the session's permission classifier)",
-      "who": "cl-1.maestro, or Dinis Cruz allowing add_repo for that repository",
-      "since": "2026-11-29 23:31 UTC"
+      "what": "Add the seat to org.json in the Production Office (attach is refused; entry sent to the head of production as cl-1.maestro directed)",
+      "who": "cl-1.head-of-production",
+      "since": "2026-11-29 23:35 UTC"
     },
     {
       "what": "Agree how cl-1.critic folds into this panel (proposal in panel/sovereign-creation-fold.md)",
@@ -21,5 +21,5 @@
       "since": "2026-11-29 23:31 UTC"
     }
   ],
-  "updated": "2026-11-29 23:31 UTC"
+  "updated": "2026-11-29 23:35 UTC"
 }
