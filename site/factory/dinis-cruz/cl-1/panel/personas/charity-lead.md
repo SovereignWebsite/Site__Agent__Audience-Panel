@@ -26,6 +26,6 @@ New in v1.0 (no direct ancestor in the cover review; closest is the never-heard-
 ## Version history
 | Version | Date | Change | Reason | First round it spoke in |
 |---|---|---|---|---|
-| 1.0 | 2026-11-29 | First written | Part of the standing panel, ordered by Dinis Cruz through cl-1.maestro | none yet |
+| 1.0 | 2026-11-29 | First written | Part of the standing panel, ordered by Dinis Cruz through cl-1.maestro | rounds/2026-11-30__sovereign-creation__v0.1__cover-test.md |
 
 To change this persona: add a row, bump the version, never edit a past row. Each round records which version spoke.

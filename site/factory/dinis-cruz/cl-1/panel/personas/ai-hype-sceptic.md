@@ -26,6 +26,6 @@ Cover review viewer 2 (sceptical young creative): tapped "not one frame generate
 ## Version history
 | Version | Date | Change | Reason | First round it spoke in |
 |---|---|---|---|---|
-| 1.0 | 2026-11-29 | First written | Part of the standing panel, ordered by Dinis Cruz through cl-1.maestro | none yet |
+| 1.0 | 2026-11-29 | First written | Part of the standing panel, ordered by Dinis Cruz through cl-1.maestro | rounds/2026-11-30__sovereign-creation__v0.1__cover-test.md |
 
 To change this persona: add a row, bump the version, never edit a past row. Each round records which version spoke.

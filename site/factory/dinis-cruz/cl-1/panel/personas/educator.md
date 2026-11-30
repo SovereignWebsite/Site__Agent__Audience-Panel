@@ -26,6 +26,6 @@ New in v1.0 (the cover review had no educator; the critic's rubric points 1, 2 a
 ## Version history
 | Version | Date | Change | Reason | First round it spoke in |
 |---|---|---|---|---|
-| 1.0 | 2026-11-29 | First written | Part of the standing panel, ordered by Dinis Cruz through cl-1.maestro | none yet |
+| 1.0 | 2026-11-29 | First written | Part of the standing panel, ordered by Dinis Cruz through cl-1.maestro | rounds/2026-11-30__sovereign-creation__v0.1__cover-test.md |
 
 To change this persona: add a row, bump the version, never edit a past row. Each round records which version spoke.
