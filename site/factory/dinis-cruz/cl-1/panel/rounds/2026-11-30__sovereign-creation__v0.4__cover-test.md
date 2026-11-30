@@ -14,7 +14,10 @@
 | Check 3 as ruled | cl-1.creative-director, 30 Nov, by message: the AI label at or above y 1000 on frame 0. Measured on the PNG, bottom edge of the pill. |
 | Not simulated | play badge and view count on tiles; the film itself |
 
-## Verdict
+## Amended verdict (2026-11-30 01:04 UTC): **Yes**
+cl-1.creative-director clarified, by message after this round, that the rule is the cover rule's check 3 as written (nothing that matters in the bottom fifth, so the whole pill must end above y 1024), and that "at or above y 1000" was a rough aim for placement, not the test. Measured: the pill capsule ends at y 1010, 14 px above y 1024, and the label text runs y 978 to 1000, inside the square crop (which ends at y 1000). Check 3 therefore **passes**; the round's other findings are unchanged (5 of 6 tap, 4 of 6 say back, only the payoff marginal), so v0.4 is a **Yes**. The original "Not yet" verdict below was correct under the y 1000 reading the panel had been given and is kept as written, so the record shows what changed and why. Reason for the change: the creative director's clarification of their own earlier ruling; the panel's measurements did not change. The creative director also declined fix 2 (a real path on the copy folder), judging that one more text element would cost the four plain-word viewers more than it wins the Sceptic.
+
+## Verdict (original, under the y 1000 reading)
 **Not yet, by about 10 pixels, and nothing else.** The AI pill measures y 966 to 1010 on the PNG, so its bottom edge is about 10 px below the creative director's line of y 1000 (the lead's note said 966 to 1011, which agrees). Everything else meets the bar: 5 of 6 tap, 4 of 6 say the one sentence back, and only the payoff check is marginal. The rule says all six checks must pass or one at most be marginal; a failed check 3 blocks the Yes. Moving the pill up by 12 px or more clears it.
 
 ## What lands
