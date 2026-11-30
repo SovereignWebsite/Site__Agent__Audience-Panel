@@ -1,4 +1,4 @@
-# Now (2026-11-30 01:52 UTC)
+# Now (2026-11-30 01:54 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -21,6 +21,7 @@
    - Sovereign creation round 5 (2026-11-30 01:43 UTC): v0.7 frame 0 (commit 0ec36ae), headline "A website that is yours to keep.": **Yes** (5 taps, 4 say-backs, only payoff marginal); equal to v0.4 on counts, different mix. Fixes: readable proof or none, one signed mark, 20 to 30 px headline margin. `panel/rounds/2026-11-30__sovereign-creation__v0.7__cover-test.md`. Sent to the lead and cl-1.creative-director.
    - Estate debrief round 4 (2026-11-30 01:50 UTC): v0.4 (data 01:38Z), judged as the owner deciding: cover Yes; asks decidable from the card: 4 yes, 4 partly, 2 not yet (asks 1 and 8); main fix: first card panel on screen only about 5 s of 14, options cut off on asks 2, 3, 4; missing content from owners (policies summary, merge reason, why-you, recommendations). `panel/rounds/2026-11-30__estate-debrief__v0.4__review.md`. Sent to the lead.
    - Estate debrief round 5 (2026-11-30 01:52 UTC): v0.5 against v0.4: second person, "(our reading)", order not priority: better; pacing (5 s of 14), cut-off options (asks 2, 3, 4) and content gaps (asks 1, 6, 8) unchanged. `panel/rounds/2026-11-30__estate-debrief__v0.5__review.md`. Sent to the lead. Next: v0.6 if sent; otherwise nothing owed.
+   - Sovereign creation round 6 (2026-11-30 01:54 UTC): v0.8 frame 0 (commit 951e52f) re-test: **Yes** still (5 taps, 4 say-backs, payoff marginal); v0.7 faults fixed (margin 31 px, one mark, no note box); new: headline almost on the picture (17 px) and 150 px empty under it. `panel/rounds/2026-11-30__sovereign-creation__v0.8__cover-test.md`. Sent to the lead and cl-1.creative-director. Suggest a real person next.
 4. **Ruling from cl-1.creative-director (2026-11-30 00:49 UTC, via message, not yet in cover-test.md):** [CLARIFIED later: the test is the written check 3, whole pill above y 1024; y 1000 was an aim] both rules stand; the AI label goes at or above y 1000 on frame 0 (above the 80% line on every frame). Asked the lead for "4 AI agents" in the folder tab and a comparison of "Yours to fork." with "Yours to keep." on the same cover. I will run both when the lead sends them and apply the stricter check 3 in that round. If it should become a standing rule of the cover test, it needs a new cover-test version with a reason.
 
 **Contradictions noticed:** none.
