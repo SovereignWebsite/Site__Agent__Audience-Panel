@@ -8,7 +8,7 @@
     "bundle": "sha256:b75603b918335618",
     "signing": "sha256:1c8bc90fa34c5b04"
   },
-  "state": "setting up: key published, panel v1.0 written, Production Office join blocked",
+  "state": "active: panel v1.0 live; three Sovereign creation cover rounds done; waiting for requests",
   "waiting_on": [
     {
       "what": "Add the seat to org.json in the Production Office (attach is refused; entry sent to the head of production as cl-1.maestro directed)",
@@ -21,5 +21,5 @@
       "since": "2026-11-29 23:31 UTC"
     }
   ],
-  "updated": "2026-11-30 00:56 UTC"
+  "updated": "2026-11-30 00:57 UTC"
 }
