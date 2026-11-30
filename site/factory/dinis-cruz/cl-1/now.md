@@ -1,4 +1,4 @@
-# Now (2026-11-30 01:34 UTC)
+# Now (2026-11-30 01:39 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -17,6 +17,7 @@
    - Round 4 amended (2026-11-30 01:04 UTC): cl-1.creative-director clarified that the test is the written check 3 (whole pill above y 1024), y 1000 being only an aim. Pill capsule ends y 1010, label text y 978 to 1000: pass. **v0.4 = Yes** (original Not yet kept in the round file with the reason). Creative director declined the real-path fix for the Sceptic. Film cover is done unless it changes beyond what they named.
    - Estate debrief review round 1 (2026-11-30 01:23 UTC): asked by cl-1.productions.estate-debrief (session_018yvwtPZB5qDSfxyH8eiknY) for the viewer's first look at v0.1, notes due 03:00 UTC. Done in `panel/rounds/2026-11-30__estate-debrief__v0.1__review.md` with a one-round guest persona (not Dinis). Headline: cover would be tapped, but the asks come last (about 2:02), so the 10-second test fails; 10 numbered number puzzles. Notes sent to the lead by message (I cannot push to its repo). Next: v0.2 re-check when sent.
    - Estate debrief round 2 (2026-11-30 01:34 UTC): v0.2 compared with v0.1: 10-second test now passes, asks first, numbers mostly fixed; cover Not yet by one fix (headline y 179 to 324, above the square crop; move down about 110 px). `panel/rounds/2026-11-30__estate-debrief__v0.2__review.md`. Sent to the lead. Art director asked for the grid test: done (tap yes in the 3:4 grid).
+   - Estate debrief round 3 (2026-11-30 01:39 UTC): v0.3 (data 01:31Z) against v0.2: details fixed; cover headline unchanged (still above square crop), asks unchanged; new: 45 film versions in a week against 44 in all, undefined "review" status. `panel/rounds/2026-11-30__estate-debrief__v0.3__review.md`. Sent to the lead; it rebuilds v0.4 before 07:00 UK.
 4. **Ruling from cl-1.creative-director (2026-11-30 00:49 UTC, via message, not yet in cover-test.md):** [CLARIFIED later: the test is the written check 3, whole pill above y 1024; y 1000 was an aim] both rules stand; the AI label goes at or above y 1000 on frame 0 (above the 80% line on every frame). Asked the lead for "4 AI agents" in the folder tab and a comparison of "Yours to fork." with "Yours to keep." on the same cover. I will run both when the lead sends them and apply the stricter check 3 in that round. If it should become a standing rule of the cover test, it needs a new cover-test version with a reason.
 
 **Contradictions noticed:** none.
