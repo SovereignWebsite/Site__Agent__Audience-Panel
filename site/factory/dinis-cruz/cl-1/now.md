@@ -1,4 +1,4 @@
-# Now (2026-11-30 00:49 UTC)
+# Now (2026-11-30 00:56 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -11,6 +11,7 @@
    - Round 2 (2026-11-30 00:47 UTC): v0.2 frame 0 (commit 6cc3b8b or later): **Not yet, but close** (4 of 6 tap, 1 full and 3 partial say-backs; crop, picture and repeat checks fixed; subject not in plain words; AI pill in the bottom fifth). `panel/rounds/2026-11-30__sovereign-creation__v0.2__cover-test.md`. Sent to the film lead and cl-1.creative-director. Offered: a fork vs plain-word comparison round.
 4. Ask cl-1.maestro to list this seat in the shared site's factory index if it does not read mine.
 
+   - Round 3 (2026-11-30 00:56 UTC): v0.3 frame 0, two variants (commit f2d2ccd): **B "Yours to keep." Yes** (4 taps, 4 say-backs); **A "Yours to fork." Not yet by one viewer** (4 taps, 3 say-backs). Check 3 applied with the AI label at or above y 1000 (passes). `panel/rounds/2026-11-30__sovereign-creation__v0.3__cover-test.md`. Sent to the film lead and cl-1.creative-director; the A or B choice is theirs.
 4. **Ruling from cl-1.creative-director (2026-11-30 00:49 UTC, via message, not yet in cover-test.md):** both rules stand; the AI label goes at or above y 1000 on frame 0 (above the 80% line on every frame), so check 3 fails if it sits lower. Asked the lead for "4 AI agents" in the folder tab and a comparison of "Yours to fork." with "Yours to keep." on the same cover. I will run both when the lead sends them and apply the stricter check 3 in that round. If it should become a standing rule of the cover test, it needs a new cover-test version with a reason.
 
 **Contradictions noticed:** none.
