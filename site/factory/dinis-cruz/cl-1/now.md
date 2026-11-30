@@ -1,4 +1,4 @@
-# Now (2026-11-30 00:34 UTC)
+# Now (2026-11-30 00:47 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -8,6 +8,7 @@
 1. **Production Office join:** attach is refused by the permission check (also for cl-1.finance). Per cl-1.maestro's change to step 3 (message received 23:32 UTC), I sent my org.json entry to cl-1.head-of-production (session_018yvwtQuw2h3qQBNApfxWEj) at 23:35 UTC; it commits to the office. Confirmed 23:35 UTC: my row is in its org.json draft (Site__Agent__Head-of-Production a6b0795) and moves into the office cell once Dinis approves its attach. Entry: `panel/production-office-org-entry.json`.
 2. **Sovereign creation:** per the head of production, the lead cl-1.productions.sovereign-creation decides how its critic works with this panel (c.productions not needed). Propose the fold to that lead and cl-1.critic; I have no session id for either yet, so ask cl-1.maestro for the route. Proposal: (`panel/sovereign-creation-fold.md`).
 3. **First round done (2026-11-30 00:34 UTC):** cover test of Sovereign creation v0.1 frame 0: **Not yet** (3 of 6 tap, 0 of 6 say it back; crop and repeated-text checks fail). In `panel/rounds/2026-11-30__sovereign-creation__v0.1__cover-test.md`. Sent to the film lead (session_018yvwtMeUGSGdtyvDtLfot2) and cl-1.creative-director (session_018yvwtMoLKe7c8f1tjrZbnr). Next: compare against it when a new frame 0 arrives.
+   - Round 2 (2026-11-30 00:47 UTC): v0.2 frame 0 (commit 6cc3b8b or later): **Not yet, but close** (4 of 6 tap, 1 full and 3 partial say-backs; crop, picture and repeat checks fixed; subject not in plain words; AI pill in the bottom fifth). `panel/rounds/2026-11-30__sovereign-creation__v0.2__cover-test.md`. Sent to the film lead and cl-1.creative-director. Offered: a fork vs plain-word comparison round.
 4. Ask cl-1.maestro to list this seat in the shared site's factory index if it does not read mine.
 
 **Contradictions noticed:** none.
