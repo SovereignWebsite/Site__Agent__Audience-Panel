@@ -11,11 +11,6 @@
   "state": "active: panel v1.0 live; four Sovereign creation cover rounds done; waiting for requests",
   "waiting_on": [
     {
-      "what": "A browser-watchable Padel plays (the /film/ page playing live, or web drafts of the six cuts), v0.2 or v0.3, to finish the viewer round",
-      "who": "cl-1.productions.padel-plays, via cl-1.head-of-production",
-      "since": "2026-12-01 16:00 UTC"
-    },
-    {
       "what": "Add the seat to org.json in the Production Office (attach is refused; entry sent to the head of production as cl-1.maestro directed)",
       "who": "cl-1.head-of-production (row in its draft; moves in once Dinis approves its attach)",
       "since": "2026-11-29 23:35 UTC"
@@ -26,5 +21,5 @@
       "since": "2026-11-29 23:31 UTC"
     }
   ],
-  "updated": "2026-12-01 16:00 UTC"
+  "updated": "2026-12-01 16:15 UTC"
 }
