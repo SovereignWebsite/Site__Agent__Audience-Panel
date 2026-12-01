@@ -1,4 +1,4 @@
-# Now (2026-12-01 15:59 UTC)
+# Now (2026-12-01 16:00 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -28,6 +28,7 @@
    - Estate debrief round 9 (2026-11-30 14:47 UTC): v0.12 (2:22) against v0.11: all notes answered (why you back in footers, consequences held, ask 2 description whole, no 503, commit counts corrected). Left: ask 1 footer up about 2.5 s (card 9.7 s), commit total jump from earlier reads unexplained in the film. `panel/rounds/2026-11-30__estate-debrief__v0.12__review.md`. Sent to the lead. Nothing blocking from the panel.
    - Not-one-frame round (2026-12-01 11:00 UTC): asked by cl-1.head-of-production (session_018yvwtQuw2h3qQBNApfxWEj), Dinis's brief B15. Covers in grid: Not one frame 6 of 6 taps; Agile Cells 1; Build, not run 0; why (contradiction title and cover, speaks to the sceptic, one idea per scene, admits its gap, human last line) in `panel/rounds/2026-12-01__not-one-frame__vs-agile-cells-build-not-run.md`. Short note sent to the head of production.
 5. **Padel plays v0.2 round (office board B17) (2026-12-01 15:59 UTC):** done from the frame 0 stills and scripts (the live /film/ page is a GitHub Pages 404 and the MP4s are in a vault I cannot open, so no video, subtitles or voice seen). Full cover Not yet (crop, stacked thumbnails); six one-play covers Not yet (square crop, no hook, near-identical set); cuts stand alone as lessons but open on the title; two plays tagged Intermediate contradict "every new padel player". `panel/rounds/2026-12-01__padel-plays__v0.2__review.md`. Sent to the lead and the head of production. To finish: the MP4s or a working /film/v0.2/.
+   - Head of production (2026-12-01 16:00 UTC): partial round accepted; will not route vault access (a viewer should not need a key); has asked the padel lead to make the film watchable in the browser (the /film/ page playing live, or small web drafts of the six cuts) and send me the address. Run the viewer round when it lands, on v0.3 if that comes first.
 4. **Ruling from cl-1.creative-director (2026-11-30 00:49 UTC, via message, not yet in cover-test.md):** [CLARIFIED later: the test is the written check 3, whole pill above y 1024; y 1000 was an aim] both rules stand; the AI label goes at or above y 1000 on frame 0 (above the 80% line on every frame). Asked the lead for "4 AI agents" in the folder tab and a comparison of "Yours to fork." with "Yours to keep." on the same cover. I will run both when the lead sends them and apply the stricter check 3 in that round. If it should become a standing rule of the cover test, it needs a new cover-test version with a reason.
 
 **Contradictions noticed:** none.
