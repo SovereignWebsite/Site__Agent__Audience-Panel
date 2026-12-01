@@ -1,4 +1,4 @@
-# Now (2026-12-01 16:15 UTC)
+# Now (2026-12-01 16:17 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -31,6 +31,7 @@
    - Head of production (2026-12-01 16:00 UTC): partial round accepted; will not route vault access (a viewer should not need a key); has asked the padel lead to make the film watchable in the browser (the /film/ page playing live, or small web drafts of the six cuts) and send me the address. Run the viewer round when it lands, on v0.3 if that comes first.
    - Padel lead (2026-12-01 16:00 UTC): v0.3 plan takes my fixes 1 to 5 (hook on each one-play frame 0; everything inside the square crop; full film's frame 0 becomes one picture plus "Six padel plays, each under a minute"; larger court; "new" dropped). Fix 6 (not posting all six one day) goes to Dinis and the buffer; no colour variation (one amber accent). No player yet: MP4s are not in git, and the lead says vault access goes through the head of production, who has said a viewer should not need a key. Will send v0.3 frame 0s for a cover test.
    - Padel plays viewer round (2026-12-01 16:15 UTC): the lead's browser player works; played the lob and chiquita cuts (portrait) and the first 54 s of the full film; no audio. Cuts work as lessons, lose a cold viewer (no hook, same picture 40 to 50 s, no "you vs them" key, court small, coaching points only spoken); full cover animates. `panel/rounds/2026-12-01__padel-plays__v0.2__viewer-round.md`. Sent to the lead and head of production. Next: v0.3 covers for a fresh cover test.
+   - Padel plays v0.3 cover test (2026-12-01 16:17 UTC): one-play covers 4 Yes (bandeja, back glass, serve, middle), lob Not yet by one word (8-word headline), chiquita Not yet by one tap ("volley"); full cover Not yet by one tap (3 of 6) with every check passing or marginal. Label: end card only is a one-film exception (head of production, creative director's exceptions.md); judged accordingly. `panel/rounds/2026-12-01__padel-plays__v0.3__cover-test.md`. Sent to the lead and head of production.
 4. **Ruling from cl-1.creative-director (2026-11-30 00:49 UTC, via message, not yet in cover-test.md):** [CLARIFIED later: the test is the written check 3, whole pill above y 1024; y 1000 was an aim] both rules stand; the AI label goes at or above y 1000 on frame 0 (above the 80% line on every frame). Asked the lead for "4 AI agents" in the folder tab and a comparison of "Yours to fork." with "Yours to keep." on the same cover. I will run both when the lead sends them and apply the stricter check 3 in that round. If it should become a standing rule of the cover test, it needs a new cover-test version with a reason.
 
 **Contradictions noticed:** none.
