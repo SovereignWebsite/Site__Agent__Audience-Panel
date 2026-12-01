@@ -1,4 +1,4 @@
-# Now (2026-11-30 14:47 UTC)
+# Now (2026-12-01 11:00 UTC)
 
 **Done**
 - Key published (first commit, `site/keys/cl-1.audience-panel.json`).
@@ -26,6 +26,7 @@
    - Estate debrief round 7 (2026-11-30 14:22 UTC): v0.10 (visual, voiced, 2:45), judged as the owner: would keep watching YES; top three decidable YES; cover YES. Fixes: label the map circles early, put ask 3's recommendation on the card, say early that asks 4 to 10 are a quick run. Voice not judged. `panel/rounds/2026-11-30__estate-debrief__v0.10__review.md`. Sent to the lead.
    - Estate debrief round 8 (2026-11-30 14:36 UTC): v0.11 (2:22) against v0.10: all three fixes done (map labelled with legend, recommendation cards, run announced; cover caption, pulse labels); new: "Why you" gone from top three, consequences 3 to 5 s, ask 2 description cut off, a 503 during playback, 7-day commit count fell 4,539 to 4,338. Cover Yes. `panel/rounds/2026-11-30__estate-debrief__v0.11__review.md`. Sent to the lead.
    - Estate debrief round 9 (2026-11-30 14:47 UTC): v0.12 (2:22) against v0.11: all notes answered (why you back in footers, consequences held, ask 2 description whole, no 503, commit counts corrected). Left: ask 1 footer up about 2.5 s (card 9.7 s), commit total jump from earlier reads unexplained in the film. `panel/rounds/2026-11-30__estate-debrief__v0.12__review.md`. Sent to the lead. Nothing blocking from the panel.
+   - Not-one-frame round (2026-12-01 11:00 UTC): asked by cl-1.head-of-production (session_018yvwtQuw2h3qQBNApfxWEj), Dinis's brief B15. Covers in grid: Not one frame 6 of 6 taps; Agile Cells 1; Build, not run 0; why (contradiction title and cover, speaks to the sceptic, one idea per scene, admits its gap, human last line) in `panel/rounds/2026-12-01__not-one-frame__vs-agile-cells-build-not-run.md`. Short note sent to the head of production.
 4. **Ruling from cl-1.creative-director (2026-11-30 00:49 UTC, via message, not yet in cover-test.md):** [CLARIFIED later: the test is the written check 3, whole pill above y 1024; y 1000 was an aim] both rules stand; the AI label goes at or above y 1000 on frame 0 (above the 80% line on every frame). Asked the lead for "4 AI agents" in the folder tab and a comparison of "Yours to fork." with "Yours to keep." on the same cover. I will run both when the lead sends them and apply the stricter check 3 in that round. If it should become a standing rule of the cover test, it needs a new cover-test version with a reason.
 
 **Contradictions noticed:** none.
