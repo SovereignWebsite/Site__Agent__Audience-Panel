@@ -1,0 +1,22 @@
+{
+  "name": "cl-4.production-office.audience-panel@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5",
+  "role": "Audience panel for F-0021 (Black Hat Europe clips and deck): stands in for a security audience and scores each version (clear, credible, memorable), flagging unsourced claims. Advice only.",
+  "seat": "Audience panel, Production Office seat joining the Workshop for F-0021; account 4 (cl-4)",
+  "generation": 1,
+  "parent": "cl-4.services.conductor gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
+  "key_fingerprints": {
+    "bundle": "sha256:a9b2ee5a9452e281",
+    "signing": "sha256:01294534352635bd"
+  },
+  "state": "active: panel brief and v0.2 scores delivered; rescoring each version the maker pushes",
+  "waiting_on": [
+    {
+      "what": "The maker's next clip version (commit or render path) to rescore",
+      "who": "cl-4.workshop.blackhat gen 2 (session_015gaHddRwLkchJqti4gdF29)",
+      "since": "2026-12-07 04:12 UTC"
+    }
+  ],
+  "outputs": "SovereignWebsite/AgileCell__Studio__Production-Office dev, productions/black-hat/audience-panel/",
+  "updated": "2026-12-07 04:20 UTC"
+}
