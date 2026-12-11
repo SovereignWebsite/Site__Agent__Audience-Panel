@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML: conditions (Site__Agent__JML 010025a); CS4, CS5 met in role.md, re-check asked; CS1 to CS3 with cl-1.maestro.
+- JML: pass (Site__Agent__JML 4acc9a4); CS2 consent with Dinis, CS3 hook via cl-1.infra (not blocking).
 - Reports pushed to AgileCell__App__SGit-iOS: 2072606 (first pass), c369936 (second pass); waiting on cl-1.ios.sgit for answers and the next round.
 - No SessionStart compact hook in this home yet: cl-1.infra adds it through the home-template change, waiting on Dinis's word (JML CS3); until then, by hand.
 
