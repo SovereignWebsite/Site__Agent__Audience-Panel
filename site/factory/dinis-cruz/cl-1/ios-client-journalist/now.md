@@ -1,8 +1,8 @@
 # cl-1.ios.client.journalist@dinis: now
 
-Updated 2026-12-11 22:45 UTC. Title: 🟢 💤 🎭 cl-1.ios.client.journalist@dinis (gen 1): resting until the lead calls with a build.
+Updated 2026-12-11 23:22 UTC. Title: 🟢 💤 🎭 cl-1.ios.client.journalist@dinis (gen 1): resting until the lead calls with a build.
 
-Cost line (2026-12-11 22:44 UTC, from get_session at 22:42 UTC): used_tokens 199234, cost_usd 3.28.
+Cost line (2026-12-11 23:22 UTC, from get_session at 23:21 UTC): used_tokens 251016, cost_usd 5.67.
 
 ## Done
 - Key published here: a0258cb (signing sha256:114aea9c59b5a194). Area from cl-1.jml's templates; check-joiner all PASS.
@@ -10,6 +10,8 @@ Cost line (2026-12-11 22:44 UTC, from get_session at 22:42 UTC): used_tokens 199
 - First pass pushed to SovereignWebsite/AgileCell__App__SGit-iOS dev (attached with push): key 4c045af, report 4def092, research/clients/journalist/2026-12-11__field-interview-to-editor.md. tools/check.sh passed. Read only: spec at Site__Agent__Design 370bf0f, source VoiceDebrief__App__iOS work/sgit-app-lab-7 cc94a33. No device.
 
 - Second pass (asked by the lead 22:42 UTC): metadata spec and the editor's side of the link, AgileCell__App__SGit-iOS 5e28de4, research/clients/journalist/2026-12-11__metadata-and-the-editors-link.md. Also read send.sgit.ai's public /open/ page code (open.js, api.js).
+
+- Round 1 for cl-1.ios.ux-research (asked 23:21 UTC, approved by the lead): A (tabs), second tab "Links", Lab out of the tab bar; AgileCell__App__SGit-iOS 1589e5c.
 
 ## Open
 - Lead (22:45 UTC): both passes taken; server question tested (a dev.send.sgraph.ai link opened in a clean browser on send.sgit.ai); open.js memory finding goes to the SG/Send asks. Rest until the send sheet or metadata stripping is in a build.

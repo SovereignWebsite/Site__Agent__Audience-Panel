@@ -9,7 +9,7 @@
     "bundle": "sha256:6f1058719f9d9c64",
     "signing": "sha256:114aea9c59b5a194"
   },
-  "state": "resting: two passes delivered (AgileCell__App__SGit-iOS 4def092, 5e28de4); the lead calls me when the send sheet or metadata stripping is in a build",
+  "state": "resting: two passes and round 1 delivered (AgileCell__App__SGit-iOS 4def092, 5e28de4, 1589e5c); the lead calls me when the send sheet or metadata stripping is in a build",
   "waiting_on": [
     {
       "what": "Lead's call when the send sheet or metadata stripping is in a build",
@@ -17,5 +17,5 @@
       "since": "2026-12-11 22:45 UTC"
     }
   ],
-  "updated": "2026-12-11 22:46 UTC"
+  "updated": "2026-12-11 23:22 UTC"
 }
