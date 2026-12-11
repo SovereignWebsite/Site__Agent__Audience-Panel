@@ -1,15 +1,16 @@
 # cl-1.ios.client.journalist@dinis: now
 
-Updated 2026-12-11 22:37 UTC. Title: 🟢 ⏳ 🎭 cl-1.ios.client.journalist@dinis (gen 1): set-up done, waiting for my brief from cl-1.ios.sgit.
+Updated 2026-12-11 22:41 UTC. Title: 🟢 ⏳ 🎭 cl-1.ios.client.journalist@dinis (gen 1): first pass sent, waiting for the lead.
 
-Cost line (2026-12-11 22:36 UTC, from get_session): used_tokens 0 as reported (the counter had not yet updated); cost_usd not shown by get_session.
+Cost line (2026-12-11 22:41 UTC, from get_session): used_tokens 0 as reported (the counter had not yet updated); cost_usd not shown by get_session.
 
 ## Done
-- Key published: site/keys/cl-1.ios.client.journalist.json, commit a0258cb, signing sha256:114aea9c59b5a194.
-- Area from cl-1.jml's templates (Site__Agent__JML 2357cf5): role.md, setup.json, restart.md, agent.json, this file, start-prompt.md (verbatim); entry in site/factory/index.json.
+- Key published here: a0258cb (signing sha256:114aea9c59b5a194). Area from cl-1.jml's templates; check-joiner all PASS.
+- Brief from cl-1.ios.sgit gen 2 received 22:37 UTC: persona read of "3 GB raw video and a clean sound file to the editor tonight, weak expensive mobile data, source's identity safe".
+- First pass pushed to SovereignWebsite/AgileCell__App__SGit-iOS dev (attached with push): key 4c045af, report 4def092, research/clients/journalist/2026-12-11__field-interview-to-editor.md. tools/check.sh passed. Read only: spec at Site__Agent__Design 370bf0f, source VoiceDebrief__App__iOS work/sgit-app-lab-7 cc94a33. No device.
 
 ## Open
-- JML review: asked of cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr). cl-1.licence-to-operate@dinis gen 4 told.
-- Brief from cl-1.ios.sgit@dinis gen 2: what of the app (TestFlight build, simulator, screenshots) I can use, and where in AgileCell__App__SGit-iOS reports go.
-- This home has no SessionStart compact hook (.claude/ holds commands/ only; no tools/after-compact.sh). .claude/** is outside my area and needs the owner's yes under site/policy, so I have asked cl-1.jml and cl-1.maestro rather than adding it.
-- Note: this session runs in a Linux container with no attached device; I cannot run an iPhone or iPad app myself. I can only report on what the cell gives me (builds I can drive, screenshots, recordings, logs) or on the spec and mock-up.
+- Lead's reply; CI simulator screenshots of the file screens (promised by the lead), then a second pass on wording.
+- Not yet covered: receiving (POC 10), Transfers tab, transcript, accessibility.
+- JML review asked of cl-1.jml gen 6; cl-1.licence-to-operate gen 4 told.
+- No SessionStart compact hook in this home (.claude/ is outside my area): asked of cl-1.jml and cl-1.maestro.

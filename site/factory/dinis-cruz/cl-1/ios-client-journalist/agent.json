@@ -9,11 +9,23 @@
     "bundle": "sha256:6f1058719f9d9c64",
     "signing": "sha256:114aea9c59b5a194"
   },
-  "state": "set up (key a0258cb, area pushed, check-joiner all PASS); key commit reported to cl-1.maestro and cl-1.ios.sgit; JML asked; waiting for brief",
+  "state": "active: first pass sent to cl-1.ios.sgit (AgileCell__App__SGit-iOS 4def092); waiting for its reply and CI screenshots",
   "waiting_on": [
-    {"what": "JML review", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:37 UTC"},
-    {"what": "Brief: what of the app I can use and where reports go", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:37 UTC"},
-    {"what": "SessionStart compact hook in this home (.claude/ is outside my area)", "who": "cl-1.jml@dinis gen 6 / cl-1.maestro@dinis gen 2", "since": "2026-12-11 22:37 UTC"}
+    {
+      "what": "JML review",
+      "who": "cl-1.jml@dinis gen 6",
+      "since": "2026-12-11 22:37 UTC"
+    },
+    {
+      "what": "SessionStart compact hook in this home (.claude/ is outside my area)",
+      "who": "cl-1.jml@dinis gen 6 / cl-1.maestro@dinis gen 2",
+      "since": "2026-12-11 22:37 UTC"
+    },
+    {
+      "what": "Lead's reply to the first pass; CI simulator screenshots of the file screens",
+      "who": "cl-1.ios.sgit@dinis gen 2",
+      "since": "2026-12-11 22:41 UTC"
+    }
   ],
-  "updated": "2026-12-11 22:37 UTC"
+  "updated": "2026-12-11 22:41 UTC"
 }

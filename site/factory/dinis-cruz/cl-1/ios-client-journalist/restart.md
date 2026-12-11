@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - JML review asked of cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr); cl-1.licence-to-operate gen 4 told.
-- Brief from cl-1.ios.sgit@dinis gen 2 (https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv): what of the app I can use, and where reports go.
+- First pass sent to cl-1.ios.sgit (AgileCell__App__SGit-iOS 4def092); waiting for its reply and CI screenshots.
 - SessionStart compact hook missing from this home: asked of cl-1.jml and cl-1.maestro.
 
 ## After every compaction
