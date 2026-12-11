@@ -10,7 +10,7 @@
     "signing": "sha256:e2b1c7ae357a3ce3"
   },
   "key_commit": "8ba8525",
-  "state": "active: first report pushed (AgileCell__App__SGit-iOS 2072606); waiting for the lead's answers and the next round",
+  "state": "active: second report pushed (AgileCell__App__SGit-iOS c369936); waiting on the lead",
   "waiting_on": [
     {
       "what": "JML review of this area",
@@ -18,10 +18,10 @@
       "since": "2026-12-11 22:36 UTC"
     },
     {
-      "what": "Answers to the report's three open questions; screenshots from CI",
+      "what": "Answers to the reports' questions (first pass 2072606, second pass c369936); screenshots from CI",
       "who": "cl-1.ios.sgit@dinis gen 2",
-      "since": "2026-12-11 22:40 UTC"
+      "since": "2026-12-11 22:43 UTC"
     }
   ],
-  "updated": "2026-12-11 22:40 UTC"
+  "updated": "2026-12-11 22:43 UTC"
 }
