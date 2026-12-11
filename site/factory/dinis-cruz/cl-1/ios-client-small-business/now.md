@@ -2,7 +2,7 @@
 
 Updated 2026-12-11 22:43 UTC. Title: 🟢 💤 🎭 (resting until cl-1.ios.sgit calls a third pass).
 
-Cost: get_session gave context_usage used_tokens 0 of 1000000 when last read (counter not updating) and no cost_usd field; recorded as read.
+Cost: get_session at 2026-12-11 22:44 UTC: context_usage used_tokens 193965 of 1000000 (recycle mark 600000), cost_usd 3.34.
 
 ## Done
 - Set up: key 8ba8525, area bae567a, check-joiner 29 PASS. JML asked of cl-1.jml; cl-1.licence-to-operate told.
