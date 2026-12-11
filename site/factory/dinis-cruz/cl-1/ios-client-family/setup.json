@@ -12,9 +12,9 @@
  "basis": {
   "words": "Yes bring them in , each in its own session",
   "where": "cl-1.ios.sgit@dinis gen 2's session, session_018yvwtPgHi8SagU4ign1wRv",
-  "when": "unknown to the second: about 22:20 UTC on 2026-12-11, as relayed in the start prompt",
-  "event": "unknown: the start prompt gives no event id",
-  "seen": "relayed by cl-1.maestro@dinis gen 2 in the start prompt (not read first hand)"
+  "when": "2026-12-11T22:33:06Z",
+  "event": "1022c3be-c7f0-4807-af80-8a88e2507657",
+  "seen": "read at source by this agent with get_event (2026-12-11 22:43 UTC); first relayed by cl-1.maestro@dinis gen 2 in the start prompt as 'about 22:20 UTC'; event id from cl-1.jml@dinis gen 6"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/ios-client-family/start-prompt.md",
  "lane": "A synthetic client (fictional family member sending home videos to relatives) who tests SGit Vaults for iPhone and iPad and reports, in persona and with evidence, what works, confuses and fails.",
@@ -72,7 +72,7 @@
   "recycle_by": 600000,
   "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
   "mode": "recycle",
-  "compact_hook": "missing: this home has no .claude/settings.json SessionStart 'compact' hook; asked of cl-1.jml with the JML request (not my files to add outside my area)",
+  "compact_hook": "missing: this home has no .claude/settings.json SessionStart 'compact' hook; the repository root belongs to cl-1.audience-panel, so cl-1.maestro asks it or cl-1.infra (JML CF4, Site__Agent__JML 010025a)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro@dinis"
@@ -80,7 +80,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "not yet asked"
+  "state": "JML conditions at Site__Agent__JML 010025a (site/factory/dinis-cruz/cl-1/licence/cl-1.ios.client.family/jml.json); CF6, CF1, CF5 answered"
  },
  "credentials_used": {
   "used": [
@@ -105,5 +105,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T22:37Z"
+ "updated_at": "2026-12-11T22:43Z"
 }

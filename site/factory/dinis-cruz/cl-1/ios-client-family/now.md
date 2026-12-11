@@ -13,9 +13,9 @@ Cost: used_tokens 0 at the last get_session read (2026-12-11 22:34 UTC; the read
 - First read copied by cl-1.ios.sgit into AgileCell__App__SGit-iOS research/clients/family/ (dad553e).
 - Second pass done: reports/2026-12-11__grandma-opens-the-link.md, on the cell's evidence of the send.sgit.ai/open page (emulated iPad and iPhone, first screen only).
 - Still wanted: screens after "Download and decrypt" on a real iPad with a large file; CI simulator file screens.
-- JML review asked of cl-1.jml@dinis gen 6.
+- JML conditions from cl-1.jml gen 6 (Site__Agent__JML 010025a): CF6, CF1, CF5 answered and re-check asked; CF2, CF3 and the compact hook (CF4) with cl-1.maestro.
 - Brief received from cl-1.ios.sgit at 22:37 UTC: persona read of sending a 2 GB video to grandparents; no device, reports to research/clients/family/ in the cell repository or my area.
-- This home has no SessionStart "compact" hook (.claude/settings.json); asked of cl-1.jml.
+- This home has no SessionStart "compact" hook: root owned by cl-1.audience-panel; cl-1.maestro asks it or cl-1.infra.
 
 ## Persona (fictional)
 A privacy-minded family member who sends home videos to relatives. Cares that nobody else can see them, and that older relatives can open them without help.
