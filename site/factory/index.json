@@ -13,6 +13,12 @@
       "account": "cl-4",
       "agent": "cl-4.production-office.audience-panel@dinis",
       "agent_json": "site/factory/dinis-cruz/cl-4/agent.json"
+    },
+    {
+      "owner": "dinis-cruz",
+      "account": "cl-1",
+      "agent": "cl-1.ios.client.family@dinis",
+      "agent_json": "site/factory/dinis-cruz/cl-1/ios-client-family/agent.json"
     }
   ]
 }

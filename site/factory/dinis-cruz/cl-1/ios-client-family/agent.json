@@ -1,0 +1,29 @@
+{
+  "name": "cl-1.ios.client.family@dinis",
+  "session": "https://claude.ai/code/session_018yvwtN7icNbN88KcE5sc9J",
+  "role": "Synthetic client (fictional family member sending home videos to relatives) testing SGit Vaults for iPhone and iPad; reports in persona, with evidence, what works, confuses and fails.",
+  "cell": "SGit iOS cell, account A (cl-1)",
+  "generation": 1,
+  "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
+  "reports_to": "cl-1.ios.sgit@dinis gen 2 (session_018yvwtPgHi8SagU4ign1wRv)",
+  "key_fingerprints": {
+    "bundle": "sha256:9ce0e2830d4a3fee",
+    "signing": "sha256:0ec82a09ed633ec4"
+  },
+  "state": "onboarding: key published, area pushed, JML review asked",
+  "waiting_on": [
+    {
+      "what": "JML review of this area",
+      "who": "cl-1.jml@dinis gen 6 (session_018yvwtNiRfNk9qsneysg6Xr)",
+      "since": "2026-12-11 22:35 UTC"
+    },
+    {
+      "what": "Brief: what to test, TestFlight access, where reports go",
+      "who": "cl-1.ios.sgit@dinis gen 2 (session_018yvwtPgHi8SagU4ign1wRv)",
+      "since": "2026-12-11 22:35 UTC"
+    }
+  ],
+  "outputs": "SovereignWebsite/AgileCell__App__SGit-iOS dev (path per cl-1.ios.sgit's brief)",
+  "setup": "setup.json",
+  "updated": "2026-12-11 22:35 UTC"
+}

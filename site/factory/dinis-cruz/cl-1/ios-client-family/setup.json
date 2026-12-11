@@ -1,0 +1,109 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.ios.client.family@dinis",
+ "session": "https://claude.ai/code/session_018yvwtN7icNbN88KcE5sc9J",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-11T22:34:23Z",
+ "basis": {
+  "words": "Yes bring them in , each in its own session",
+  "where": "cl-1.ios.sgit@dinis gen 2's session, session_018yvwtPgHi8SagU4ign1wRv",
+  "when": "unknown to the second: about 22:20 UTC on 2026-12-11, as relayed in the start prompt",
+  "event": "unknown: the start prompt gives no event id",
+  "seen": "relayed by cl-1.maestro@dinis gen 2 in the start prompt (not read first hand)"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/ios-client-family/start-prompt.md",
+ "lane": "A synthetic client (fictional family member sending home videos to relatives) who tests SGit Vaults for iPhone and iPad and reports, in persona and with evidence, what works, confuses and fails.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Audience-Panel",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/ios-client-family/",
+  "access": "push",
+  "push_works": "2e7f63ddadc5c6aa9fbf7a3f9e46caf74067cf72"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/AgileCell__App__SGit-iOS",
+   "branch": "dev",
+   "role": "the cell repository for my test reports",
+   "access": "push",
+   "push_needed": true,
+   "checked": "not yet read: brief from cl-1.ios.sgit pending"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Design",
+   "branch": "dev",
+   "role": "cl-1.design's spec and mock-up for the SGit files home",
+   "access": "read",
+   "push_needed": false,
+   "checked": "not yet read"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "joiner templates and check-joiner.mjs",
+   "access": "read",
+   "push_needed": false,
+   "checked": "2357cf5cbb0bda9e038af8d60da2e7204ac8060a"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.ios.client.family.json",
+  "commit": "2e7f63ddadc5c6aa9fbf7a3f9e46caf74067cf72",
+  "signing_fingerprint": "sha256:0ec82a09ed633ec4",
+  "previous_generations": "none"
+ },
+ "title": "🟣 ▶️ 🎭 cl-1.ios.client.family@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
+  "compact_hook": "missing: this home has no .claude/settings.json SessionStart 'compact' hook; asked of cl-1.jml with the JML request (not my files to add outside my area)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "OPEN_ROUTER_KEY",
+   "OPENROUTER_API_KEY",
+   "SG_SEND_ACCESS_TOKEN",
+   "GH_TOKEN",
+   "GITHUB_TOKEN",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "PT_PILOT_ACCESS_KEY",
+   "CLAUDE_SESSION_INGRESS_TOKEN_FILE",
+   "CLAUDE_CODE_MESSAGING_TOKEN",
+   "proxy-injected hosts: api.mistral.ai, dev.send.sgraph.ai",
+   "connectors: Google Drive, Claude Docs"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-11T22:35Z"
+}
