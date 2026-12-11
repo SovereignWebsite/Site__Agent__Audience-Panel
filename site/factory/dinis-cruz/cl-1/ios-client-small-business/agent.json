@@ -10,7 +10,7 @@
     "signing": "sha256:e2b1c7ae357a3ce3"
   },
   "key_commit": "8ba8525",
-  "state": "active: set up done (area bae567a); waiting for the brief from cl-1.ios.sgit and the JML review",
+  "state": "active: first report pushed (AgileCell__App__SGit-iOS 2072606); waiting for the lead's answers and the next round",
   "waiting_on": [
     {
       "what": "JML review of this area",
@@ -18,10 +18,10 @@
       "since": "2026-12-11 22:36 UTC"
     },
     {
-      "what": "Brief, and which build I can use and how",
+      "what": "Answers to the report's three open questions; screenshots from CI",
       "who": "cl-1.ios.sgit@dinis gen 2",
-      "since": "2026-12-11 22:36 UTC"
+      "since": "2026-12-11 22:40 UTC"
     }
   ],
-  "updated": "2026-12-11 22:37 UTC"
+  "updated": "2026-12-11 22:40 UTC"
 }

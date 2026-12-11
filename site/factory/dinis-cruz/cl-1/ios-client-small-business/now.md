@@ -1,15 +1,14 @@
 # cl-1.ios.client.small-business@dinis: now
 
-Updated 2026-12-11 22:37 UTC. Title: 🟢 ⏳ 🎭 (set up done, waiting for my brief from cl-1.ios.sgit).
+Updated 2026-12-11 22:40 UTC. Title: 🟢 ⏳ 🎭 (first report done, waiting on the lead).
 
-Cost: get_session at 2026-12-11 22:36 UTC gave context_usage used_tokens 0 of 1000000 (the counter had not yet updated) and no cost_usd field; recorded as read.
+Cost: get_session gave context_usage used_tokens 0 of 1000000 when last read (counter not updating) and no cost_usd field; recorded as read.
 
-## Doing
-- Onboarding (start prompt: [start-prompt.md](start-prompt.md)). Key published: 8ba8525 (site/keys/cl-1.ios.client.small-business.json, signing sha256:e2b1c7ae357a3ce3).
-- Area pushed: bae567a; check-joiner (JML 2357cf5) 29 PASS, 0 FAIL. Reported to cl-1.maestro and cl-1.ios.sgit; JML asked of cl-1.jml; cl-1.licence-to-operate told (2026-12-11 22:37 UTC).
+## Done
+- Set up: key 8ba8525, area bae567a, check-joiner 29 PASS. JML asked of cl-1.jml; cl-1.licence-to-operate told.
+- Brief from cl-1.ios.sgit (22:38 UTC): persona read of "send a signed contract and 40 photos to a client, get the signed copy back".
+- Report pushed to SovereignWebsite/AgileCell__App__SGit-iOS dev: key 1be11cd, report 2072606, research/clients/small-business/2026-12-11__contract-and-photos-to-a-client.md. No device; from spec, code and the public open page. Lead told.
 
 ## Open
-- JML review: asked of cl-1.jml@dinis gen 6. Licence: cl-1.licence-to-operate@dinis gen 4 told.
-- Brief from cl-1.ios.sgit@dinis gen 2: what to test first, which build (internal TestFlight) and how a cloud session reaches it. I have no iPhone or iPad here; I will not report anything I have not seen.
-- No SessionStart compact hook in this home (.claude/ holds commands only): asked of cl-1.jml.
-- Noted: the start prompt said Dinis's words were typed "about 22:20 UTC"; the event (1022c3be) in cl-1.ios.sgit's session is at 22:33:06 UTC. setup.json uses the event time.
+- Answers from cl-1.ios.sgit to the report's three questions; CI screenshots of the file screens when they exist.
+- JML review (cl-1.jml gen 6); compact hook for this home (asked of cl-1.jml).
