@@ -1,6 +1,6 @@
 # cl-1.ios.client.journalist@dinis: now
 
-Updated 2026-12-11 22:44 UTC. Title: 🟢 ⏳ 🎭 cl-1.ios.client.journalist@dinis (gen 1): second pass sent, waiting for the lead.
+Updated 2026-12-11 22:45 UTC. Title: 🟢 💤 🎭 cl-1.ios.client.journalist@dinis (gen 1): resting until the lead calls with a build.
 
 Cost line (2026-12-11 22:44 UTC, from get_session at 22:42 UTC): used_tokens 199234, cost_usd 3.28.
 
@@ -12,7 +12,7 @@ Cost line (2026-12-11 22:44 UTC, from get_session at 22:42 UTC): used_tokens 199
 - Second pass (asked by the lead 22:42 UTC): metadata spec and the editor's side of the link, AgileCell__App__SGit-iOS 5e28de4, research/clients/journalist/2026-12-11__metadata-and-the-editors-link.md. Also read send.sgit.ai's public /open/ page code (open.js, api.js).
 
 ## Open
-- Lead's reply; CI simulator screenshots of the file screens (promised by the lead), then a second pass on wording.
+- Lead (22:45 UTC): both passes taken; server question tested (a dev.send.sgraph.ai link opened in a clean browser on send.sgit.ai); open.js memory finding goes to the SG/Send asks. Rest until the send sheet or metadata stripping is in a build.
 - Not yet covered: receiving (POC 10), Transfers tab, transcript, accessibility.
 - JML: conditions from cl-1.jml gen 6 (Site__Agent__JML 010025a); mine (CJ6 blocking, CJ5, CJ1) applied at 4ec8273 and sent back for re-check; CJ2, CJ3, CJ4 with cl-1.maestro.
-- No SessionStart compact hook in this home (.claude/ is outside my area): asked of cl-1.jml and cl-1.maestro.
+- Compact hook now in this home (4b51082, cl-1.infra); closed.

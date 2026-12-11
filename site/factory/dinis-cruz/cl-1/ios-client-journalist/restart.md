@@ -6,8 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - JML conditions applied (4ec8273), re-check asked of cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr); CJ2-CJ4 with cl-1.maestro.
-- First and second passes sent to cl-1.ios.sgit (AgileCell__App__SGit-iOS 4def092, 5e28de4); waiting for its reply and CI screenshots.
-- SessionStart compact hook missing from this home: asked of cl-1.jml and cl-1.maestro.
+- Two passes delivered (AgileCell__App__SGit-iOS 4def092, 5e28de4); resting until cl-1.ios.sgit calls with a build (send sheet or metadata stripping).
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

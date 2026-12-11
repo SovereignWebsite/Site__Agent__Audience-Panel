@@ -9,7 +9,7 @@
     "bundle": "sha256:6f1058719f9d9c64",
     "signing": "sha256:114aea9c59b5a194"
   },
-  "state": "active: second pass sent to cl-1.ios.sgit (AgileCell__App__SGit-iOS 5e28de4); waiting for its reply",
+  "state": "resting: two passes delivered (AgileCell__App__SGit-iOS 4def092, 5e28de4); the lead calls me when the send sheet or metadata stripping is in a build",
   "waiting_on": [
     {
       "what": "JML review",
@@ -17,15 +17,10 @@
       "since": "2026-12-11 22:37 UTC"
     },
     {
-      "what": "SessionStart compact hook in this home (.claude/ is outside my area)",
-      "who": "cl-1.jml@dinis gen 6 / cl-1.maestro@dinis gen 2",
-      "since": "2026-12-11 22:37 UTC"
-    },
-    {
-      "what": "Lead's reply to the second pass; CI simulator screenshots of the file screens",
+      "what": "Lead's call when the send sheet or metadata stripping is in a build",
       "who": "cl-1.ios.sgit@dinis gen 2",
-      "since": "2026-12-11 22:44 UTC"
+      "since": "2026-12-11 22:45 UTC"
     }
   ],
-  "updated": "2026-12-11 22:44 UTC"
+  "updated": "2026-12-11 22:45 UTC"
 }
