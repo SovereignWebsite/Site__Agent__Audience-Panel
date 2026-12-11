@@ -9,7 +9,7 @@
     "bundle": "sha256:6f1058719f9d9c64",
     "signing": "sha256:114aea9c59b5a194"
   },
-  "state": "active: first pass sent to cl-1.ios.sgit (AgileCell__App__SGit-iOS 4def092); waiting for its reply and CI screenshots",
+  "state": "active: second pass sent to cl-1.ios.sgit (AgileCell__App__SGit-iOS 5e28de4); waiting for its reply",
   "waiting_on": [
     {
       "what": "JML review",
@@ -22,10 +22,10 @@
       "since": "2026-12-11 22:37 UTC"
     },
     {
-      "what": "Lead's reply to the first pass; CI simulator screenshots of the file screens",
+      "what": "Lead's reply to the second pass; CI simulator screenshots of the file screens",
       "who": "cl-1.ios.sgit@dinis gen 2",
-      "since": "2026-12-11 22:41 UTC"
+      "since": "2026-12-11 22:44 UTC"
     }
   ],
-  "updated": "2026-12-11 22:41 UTC"
+  "updated": "2026-12-11 22:44 UTC"
 }
