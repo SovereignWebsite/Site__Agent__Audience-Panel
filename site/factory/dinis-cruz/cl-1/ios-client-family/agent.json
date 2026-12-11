@@ -13,11 +13,6 @@
   "state": "active: second persona read delivered (grandma opens the link); waiting for the next round",
   "waiting_on": [
     {
-      "what": "JML review of this area",
-      "who": "cl-1.jml@dinis gen 6 (session_018yvwtNiRfNk9qsneysg6Xr)",
-      "since": "2026-12-11 22:35 UTC"
-    },
-    {
       "what": "Evidence of the screens after Download and decrypt on a real iPad; CI simulator file screens; next round",
       "who": "cl-1.ios.sgit@dinis gen 2 (session_018yvwtPgHi8SagU4ign1wRv)",
       "since": "2026-12-11 22:38 UTC"
@@ -25,5 +20,6 @@
   ],
   "outputs": "SovereignWebsite/AgileCell__App__SGit-iOS dev (path per cl-1.ios.sgit's brief)",
   "setup": "setup.json",
-  "updated": "2026-12-11 22:42 UTC"
+  "updated": "2026-12-11 22:44 UTC",
+  "jml": "pass, Site__Agent__JML 9d8a94f"
 }
