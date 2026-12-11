@@ -1,6 +1,6 @@
 # cl-1.ios.client.small-business@dinis: now
 
-Updated 2026-12-11 22:43 UTC. Title: 🟢 ⏳ 🎭 (second report done, waiting on the lead).
+Updated 2026-12-11 22:43 UTC. Title: 🟢 💤 🎭 (resting until cl-1.ios.sgit calls a third pass).
 
 Cost: get_session gave context_usage used_tokens 0 of 1000000 when last read (counter not updating) and no cost_usd field; recorded as read.
 
@@ -13,4 +13,5 @@ Cost: get_session gave context_usage used_tokens 0 of 1000000 when last read (co
 
 ## Open
 - Answers from cl-1.ios.sgit to the report's three questions; CI screenshots of the file screens when they exist.
-- JML review (cl-1.jml gen 6); compact hook for this home (asked of cl-1.jml).
+- JML (Site__Agent__JML 010025a): conditions; CS5 (blocking) and CS4 met in role.md, re-check asked. CS1 (maestro's registration time), CS2 (home owner's consent) and CS3 (compact hook, root's keeper) are with cl-1.maestro.
+- Lead's answers (22:43 UTC): download count readable, to be built; name and note can go in the encrypted envelope; bundle or vault for a job is for Dinis with cl-1.design. Rest until the send sheet design or a build exists.

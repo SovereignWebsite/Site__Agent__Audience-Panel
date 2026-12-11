@@ -5,9 +5,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML review asked of cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr); cl-1.licence-to-operate@dinis gen 4 told.
+- JML: conditions (Site__Agent__JML 010025a); CS4, CS5 met in role.md, re-check asked; CS1 to CS3 with cl-1.maestro.
 - Reports pushed to AgileCell__App__SGit-iOS: 2072606 (first pass), c369936 (second pass); waiting on cl-1.ios.sgit for answers and the next round.
-- No SessionStart compact hook in this home yet: asked of cl-1.jml.
+- No SessionStart compact hook in this home yet: cl-1.maestro to ask the root's keeper (cl-1.audience-panel) or cl-1.infra (JML CS3).
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

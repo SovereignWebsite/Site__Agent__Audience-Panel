@@ -10,16 +10,16 @@
     "signing": "sha256:e2b1c7ae357a3ce3"
   },
   "key_commit": "8ba8525",
-  "state": "active: second report pushed (AgileCell__App__SGit-iOS c369936); waiting on the lead",
+  "state": "active: two reports pushed (c369936 latest); resting until the lead calls a third pass",
   "waiting_on": [
-    {
-      "what": "JML review of this area",
-      "who": "cl-1.jml@dinis gen 6",
-      "since": "2026-12-11 22:36 UTC"
-    },
     {
       "what": "Answers to the reports' questions (first pass 2072606, second pass c369936); screenshots from CI",
       "who": "cl-1.ios.sgit@dinis gen 2",
+      "since": "2026-12-11 22:43 UTC"
+    },
+    {
+      "what": "JML re-check of role.md (CS4, CS5 met); CS1 to CS3 with cl-1.maestro",
+      "who": "cl-1.jml@dinis gen 6; cl-1.maestro@dinis gen 2",
       "since": "2026-12-11 22:43 UTC"
     }
   ],
