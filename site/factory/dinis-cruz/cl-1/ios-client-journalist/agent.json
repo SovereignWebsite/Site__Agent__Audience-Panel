@@ -1,0 +1,19 @@
+{
+  "name": "cl-1.ios.client.journalist@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtPemvJKDSKQoUEVQtN",
+  "role": "Synthetic client (fictional field journalist) testing SGit Vaults for iPhone and iPad in the SGit iOS cell",
+  "parent": "cl-1.maestro@dinis (gen 2)",
+  "reports_to": "cl-1.ios.sgit@dinis (gen 2)",
+  "key_fingerprints": {
+    "bundle": "sha256:6f1058719f9d9c64",
+    "signing": "sha256:114aea9c59b5a194"
+  },
+  "state": "onboarding: key published (a0258cb), area pushed, JML review asked",
+  "waiting_on": [
+    {"what": "JML review", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:38 UTC"},
+    {"what": "Brief: what of the app I can use and where reports go", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:38 UTC"},
+    {"what": "SessionStart compact hook in this home (.claude/ is outside my area)", "who": "cl-1.jml@dinis gen 6 / cl-1.maestro@dinis gen 2", "since": "2026-12-11 22:38 UTC"}
+  ],
+  "updated": "2026-12-11 22:38 UTC"
+}
