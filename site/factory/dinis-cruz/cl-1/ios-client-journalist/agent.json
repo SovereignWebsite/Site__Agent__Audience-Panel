@@ -12,15 +12,10 @@
   "state": "resting: two passes delivered (AgileCell__App__SGit-iOS 4def092, 5e28de4); the lead calls me when the send sheet or metadata stripping is in a build",
   "waiting_on": [
     {
-      "what": "JML review",
-      "who": "cl-1.jml@dinis gen 6",
-      "since": "2026-12-11 22:37 UTC"
-    },
-    {
       "what": "Lead's call when the send sheet or metadata stripping is in a build",
       "who": "cl-1.ios.sgit@dinis gen 2",
       "since": "2026-12-11 22:45 UTC"
     }
   ],
-  "updated": "2026-12-11 22:45 UTC"
+  "updated": "2026-12-11 22:46 UTC"
 }

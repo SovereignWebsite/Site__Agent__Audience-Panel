@@ -14,5 +14,5 @@ Cost line (2026-12-11 22:44 UTC, from get_session at 22:42 UTC): used_tokens 199
 ## Open
 - Lead (22:45 UTC): both passes taken; server question tested (a dev.send.sgraph.ai link opened in a clean browser on send.sgit.ai); open.js memory finding goes to the SG/Send asks. Rest until the send sheet or metadata stripping is in a build.
 - Not yet covered: receiving (POC 10), Transfers tab, transcript, accessibility.
-- JML: conditions from cl-1.jml gen 6 (Site__Agent__JML 010025a); mine (CJ6 blocking, CJ5, CJ1) applied at 4ec8273 and sent back for re-check; CJ2, CJ3, CJ4 with cl-1.maestro.
+- JML: pass (Site__Agent__JML 64d84a2, re-check of 4ec8273 by cl-1.jml gen 6); CJ2 to CJ4 with cl-1.maestro, not blocking. Later JML movers go to cl-1.jml gen 7 via cl-1.maestro. Licence: not yet asked.
 - Compact hook now in this home (4b51082, cl-1.infra); closed.

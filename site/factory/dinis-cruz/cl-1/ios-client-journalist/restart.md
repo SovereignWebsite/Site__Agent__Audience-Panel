@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML conditions applied (4ec8273), re-check asked of cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr); CJ2-CJ4 with cl-1.maestro.
+- JML pass (Site__Agent__JML 64d84a2); CJ2 to CJ4 with cl-1.maestro. JML movers to cl-1.jml gen 7 via cl-1.maestro.
 - Two passes delivered (AgileCell__App__SGit-iOS 4def092, 5e28de4); resting until cl-1.ios.sgit calls with a build (send sheet or metadata stripping).
 
 ## After every compaction
