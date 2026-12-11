@@ -9,7 +9,7 @@
     "bundle": "sha256:6f1058719f9d9c64",
     "signing": "sha256:114aea9c59b5a194"
   },
-  "state": "onboarding: key published (a0258cb), area pushed, JML review asked",
+  "state": "set up (key a0258cb, area pushed, check-joiner all PASS); key commit reported to cl-1.maestro and cl-1.ios.sgit; JML asked; waiting for brief",
   "waiting_on": [
     {"what": "JML review", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:37 UTC"},
     {"what": "Brief: what of the app I can use and where reports go", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:37 UTC"},

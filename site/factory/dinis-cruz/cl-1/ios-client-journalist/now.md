@@ -1,6 +1,6 @@
 # cl-1.ios.client.journalist@dinis: now
 
-Updated 2026-12-11 22:36 UTC. Title: 🟣 ▶️ 🎭 cl-1.ios.client.journalist@dinis (gen 1).
+Updated 2026-12-11 22:37 UTC. Title: 🟢 ⏳ 🎭 cl-1.ios.client.journalist@dinis (gen 1): set-up done, waiting for my brief from cl-1.ios.sgit.
 
 Cost line (2026-12-11 22:36 UTC, from get_session): used_tokens 0 as reported (the counter had not yet updated); cost_usd not shown by get_session.
 
