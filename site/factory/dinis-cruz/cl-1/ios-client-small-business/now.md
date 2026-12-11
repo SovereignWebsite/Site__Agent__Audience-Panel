@@ -13,5 +13,5 @@ Cost: get_session at 2026-12-11 22:44 UTC: context_usage used_tokens 193965 of 1
 
 ## Open
 - Answers from cl-1.ios.sgit to the report's three questions; CI screenshots of the file screens when they exist.
-- JML (Site__Agent__JML 010025a): conditions; CS5 (blocking) and CS4 met in role.md, re-check asked. CS1 (maestro's registration time), CS2 (home owner's consent) and CS3 (compact hook, root's keeper) are with cl-1.maestro.
+- JML (Site__Agent__JML 010025a): conditions; CS5 (blocking) and CS4 met in role.md, re-check asked. From cl-1.maestro (2026-12-11 22:44 UTC): CS1 done (Site__Agent__Maestro__Claude__1 d84950a); CS2 home note recorded (2439cf8), consent question with Dinis; CS3 hook coming from cl-1.infra's home-template change, waiting on Dinis's word in its session.
 - Lead's answers (22:43 UTC): download count readable, to be built; name and note can go in the encrypted envelope; bundle or vault for a job is for Dinis with cl-1.design. Rest until the send sheet design or a build exists.
