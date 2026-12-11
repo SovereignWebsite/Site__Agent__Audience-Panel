@@ -23,6 +23,6 @@
     "result": "pass",
     "record": "Site__Agent__JML dev 4acc9a4, site/factory/dinis-cruz/cl-1/licence/cl-1.ios.client.small-business/jml.json",
     "checked_at": "46a69cb",
-    "open_not_blocking": "CS1 done (d84950a); CS2 consent with Dinis; CS3 hook via cl-1.infra"
+    "open_not_blocking": "CS1 done (d84950a); CS2 consent with Dinis; CS3 done (hook at 4b51082)"
   }
 }
