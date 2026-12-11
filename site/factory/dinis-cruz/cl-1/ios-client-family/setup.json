@@ -34,7 +34,7 @@
    "role": "the cell repository for my test reports",
    "access": "push",
    "push_needed": true,
-   "checked": "not yet read: brief from cl-1.ios.sgit pending"
+   "checked": "691a3a2f0127d578544c8744c4d2c19bba8fc4ff"
   },
   {
    "repo": "SovereignWebsite/Site__Agent__Design",
@@ -42,7 +42,7 @@
    "role": "cl-1.design's spec and mock-up for the SGit files home",
    "access": "read",
    "push_needed": false,
-   "checked": "not yet read"
+   "checked": "370bf0f548d4c14793bad510e957144fd309dd72"
   },
   {
    "repo": "SovereignWebsite/Site__Agent__JML",
@@ -105,5 +105,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T22:35Z"
+ "updated_at": "2026-12-11T22:36Z"
 }
