@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - JML: pass (Site__Agent__JML 4acc9a4); CS2 consent with Dinis (not blocking); compact hook in place (4b51082).
-- Reports pushed to AgileCell__App__SGit-iOS: 2072606 (first pass), c369936 (second pass); waiting on cl-1.ios.sgit for answers and the next round.
+- Reports pushed to AgileCell__App__SGit-iOS: 2072606 (first pass), c369936 (second pass), 73319fb (UX round 1); waiting on cl-1.ios.sgit for answers and the next round.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
