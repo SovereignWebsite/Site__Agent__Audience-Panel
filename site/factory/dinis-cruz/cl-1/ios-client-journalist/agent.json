@@ -11,9 +11,9 @@
   },
   "state": "onboarding: key published (a0258cb), area pushed, JML review asked",
   "waiting_on": [
-    {"what": "JML review", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:38 UTC"},
-    {"what": "Brief: what of the app I can use and where reports go", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:38 UTC"},
-    {"what": "SessionStart compact hook in this home (.claude/ is outside my area)", "who": "cl-1.jml@dinis gen 6 / cl-1.maestro@dinis gen 2", "since": "2026-12-11 22:38 UTC"}
+    {"what": "JML review", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:37 UTC"},
+    {"what": "Brief: what of the app I can use and where reports go", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:37 UTC"},
+    {"what": "SessionStart compact hook in this home (.claude/ is outside my area)", "who": "cl-1.jml@dinis gen 6 / cl-1.maestro@dinis gen 2", "since": "2026-12-11 22:37 UTC"}
   ],
-  "updated": "2026-12-11 22:38 UTC"
+  "updated": "2026-12-11 22:37 UTC"
 }
