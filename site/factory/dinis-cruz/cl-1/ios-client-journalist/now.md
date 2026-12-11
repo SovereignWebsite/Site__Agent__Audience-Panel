@@ -14,5 +14,5 @@ Cost line (2026-12-11 22:44 UTC, from get_session at 22:42 UTC): used_tokens 199
 ## Open
 - Lead's reply; CI simulator screenshots of the file screens (promised by the lead), then a second pass on wording.
 - Not yet covered: receiving (POC 10), Transfers tab, transcript, accessibility.
-- JML review asked of cl-1.jml gen 6; cl-1.licence-to-operate gen 4 told.
+- JML: conditions from cl-1.jml gen 6 (Site__Agent__JML 010025a); mine (CJ6 blocking, CJ5, CJ1) applied at 4ec8273 and sent back for re-check; CJ2, CJ3, CJ4 with cl-1.maestro.
 - No SessionStart compact hook in this home (.claude/ is outside my area): asked of cl-1.jml and cl-1.maestro.
