@@ -12,9 +12,9 @@
  "basis": {
   "words": "Yes bring them in , each in its own session",
   "where": "cl-1.ios.sgit@dinis gen 2's session, session_018yvwtPgHi8SagU4ign1wRv",
-  "when": "unknown to the minute: about 22:20 UTC on 11 Dec 2026, as relayed in the start prompt",
-  "event": "unknown: not given in the start prompt",
-  "seen": "relayed by cl-1.maestro@dinis gen 2 in the start prompt (not read first hand)"
+  "when": "2026-12-11T22:33:06Z",
+  "event": "1022c3be-c7f0-4807-af80-8a88e2507657",
+  "seen": "relayed by cl-1.maestro@dinis gen 2 in the start prompt (which said about 22:20 UTC); event id and time read at source by the parent with get_event, as given in cl-1.jml gen 6's review (Site__Agent__JML 010025a, CJ1); not read first hand by me"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/ios-client-journalist/start-prompt.md",
  "lane": "A synthetic client (fictional field journalist) who tests SGit Vaults for iPhone and iPad and reports, in persona and with evidence, what works, what confuses and what fails, to cl-1.ios.sgit.",
@@ -99,5 +99,6 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T22:41Z"
+ "updated_at": "2026-12-11T22:45Z",
+ "relayed_intent": "'them' is the UX researcher and three synthetic clients proposed by cl-1.ios.sgit at event 7c0d42b8 (22:02:08Z), relaying cl-1.maestro; relayed to cl-1.maestro at 2ba993dc (22:33:11Z); cl-1.maestro started three (428bb700, 22:34:39Z). Source: cl-1.jml gen 6, CJ1."
 }
