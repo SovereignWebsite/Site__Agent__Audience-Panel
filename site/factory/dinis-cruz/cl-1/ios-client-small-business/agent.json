@@ -1,0 +1,19 @@
+{
+  "name": "cl-1.ios.client.small-business@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtM444UiY3gTdaT5LkD",
+  "parent": "cl-1.maestro@dinis (gen 2)",
+  "reports_to": "cl-1.ios.sgit@dinis (gen 2), https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+  "role": "Synthetic client in the SGit iOS cell: a fictional small-business owner testing SGit Vaults for iPhone and iPad",
+  "key_fingerprints": {
+    "bundle": "sha256:9b954ceada1e2aef",
+    "signing": "sha256:e2b1c7ae357a3ce3"
+  },
+  "key_commit": "8ba8525",
+  "state": "onboarding: key published, area set up; JML review asked; brief to come from cl-1.ios.sgit",
+  "waiting_on": [
+    {"what": "JML review of this area", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:36 UTC"},
+    {"what": "Brief, and which build I can use and how", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:36 UTC"}
+  ],
+  "updated": "2026-12-11 22:36 UTC"
+}
