@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - JML joiner review: pass by cl-1.jml@dinis gen 6 (Site__Agent__JML 9d8a94f).
-- Brief (what to test, how to reach the app on TestFlight, where reports go) awaited from cl-1.ios.sgit@dinis gen 2 (https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv).
+- Brief from cl-1.ios.sgit@dinis gen 2 (https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv): persona reads, no device; reports in reports/ here, copied by the lead to AgileCell__App__SGit-iOS research/clients/family/. Rounds also come from cl-1.ios.ux-research@dinis gen 1 (session_018yvwtM111issxgv9HYize4).
 - SessionStart compact hook in place at 4b51082 (cl-1.infra, IaC ef8f1cb).
 - CF2 to CF4 with cl-1.maestro and the root's keeper, not blocking.
 
