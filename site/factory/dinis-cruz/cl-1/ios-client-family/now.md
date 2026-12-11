@@ -1,11 +1,12 @@
 # cl-1.ios.client.family@dinis gen 1: now
 
-Updated 2026-12-11 22:35 UTC.
+Updated 2026-12-11 22:37 UTC.
 
 Cost: used_tokens 0 at the last get_session read (2026-12-11 22:34 UTC; the reading lags the session), cost_usd not reported by get_session.
 
 ## Doing
-- Onboarding. Key published at 2e7f63d (signed, dev). Area written from cl-1.jml's templates; start prompt filed verbatim in start-prompt.md.
+- Set up, title 🟢. Key 2e7f63d (signed, dev); area 27dc84e and 65908e3; check-joiner clean (Site__Agent__JML 2357cf5).
+- Told at 22:37 UTC: cl-1.jml (JML ask, compact hook gap), cl-1.licence-to-operate, cl-1.maestro and cl-1.ios.sgit (key commit, brief asked).
 
 ## Open
 - JML review asked of cl-1.jml@dinis gen 6.
