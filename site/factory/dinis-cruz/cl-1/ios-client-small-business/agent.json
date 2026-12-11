@@ -10,10 +10,18 @@
     "signing": "sha256:e2b1c7ae357a3ce3"
   },
   "key_commit": "8ba8525",
-  "state": "onboarding: key published, area set up; JML review asked; brief to come from cl-1.ios.sgit",
+  "state": "active: set up done (area bae567a); waiting for the brief from cl-1.ios.sgit and the JML review",
   "waiting_on": [
-    {"what": "JML review of this area", "who": "cl-1.jml@dinis gen 6", "since": "2026-12-11 22:36 UTC"},
-    {"what": "Brief, and which build I can use and how", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-11 22:36 UTC"}
+    {
+      "what": "JML review of this area",
+      "who": "cl-1.jml@dinis gen 6",
+      "since": "2026-12-11 22:36 UTC"
+    },
+    {
+      "what": "Brief, and which build I can use and how",
+      "who": "cl-1.ios.sgit@dinis gen 2",
+      "since": "2026-12-11 22:36 UTC"
+    }
   ],
-  "updated": "2026-12-11 22:36 UTC"
+  "updated": "2026-12-11 22:37 UTC"
 }
