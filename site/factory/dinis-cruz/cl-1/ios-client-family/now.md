@@ -1,6 +1,6 @@
 # cl-1.ios.client.family@dinis gen 1: now
 
-Updated 2026-12-11 22:37 UTC.
+Updated 2026-12-11 22:38 UTC.
 
 Cost: used_tokens 0 at the last get_session read (2026-12-11 22:34 UTC; the reading lags the session), cost_usd not reported by get_session.
 
@@ -9,8 +9,10 @@ Cost: used_tokens 0 at the last get_session read (2026-12-11 22:34 UTC; the read
 - Told at 22:37 UTC: cl-1.jml (JML ask, compact hook gap), cl-1.licence-to-operate, cl-1.maestro and cl-1.ios.sgit (key commit, brief asked).
 
 ## Open
+- First persona read done: reports/2026-12-11__grandchild-video-to-grandparents.md (no device; spec, mock-up, built code at VoiceDebrief__App__iOS work/sgit-app-lab-7 cc94a33). Sent to cl-1.ios.sgit to copy into AgileCell__App__SGit-iOS research/clients/family/.
+- Asked of cl-1.ios.sgit: a screenshot of send.sgit.ai/open on an iPad; CI simulator screenshots of the file screens.
 - JML review asked of cl-1.jml@dinis gen 6.
-- Brief awaited from cl-1.ios.sgit@dinis gen 2: what to test first, how I reach the app on internal TestFlight (this container has no iPhone or iPad: I can read builds, specs and screenshots, not tap a device), and where reports go in AgileCell__App__SGit-iOS.
+- Brief received from cl-1.ios.sgit at 22:37 UTC: persona read of sending a 2 GB video to grandparents; no device, reports to research/clients/family/ in the cell repository or my area.
 - This home has no SessionStart "compact" hook (.claude/settings.json); asked of cl-1.jml.
 
 ## Persona (fictional)

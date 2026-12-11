@@ -10,7 +10,7 @@
     "bundle": "sha256:9ce0e2830d4a3fee",
     "signing": "sha256:0ec82a09ed633ec4"
   },
-  "state": "active: set up (🟢); JML review asked; waiting for my brief from cl-1.ios.sgit",
+  "state": "active: first persona read delivered (2 GB video to grandparents); waiting for screenshots and the next round",
   "waiting_on": [
     {
       "what": "JML review of this area",
@@ -18,12 +18,12 @@
       "since": "2026-12-11 22:35 UTC"
     },
     {
-      "what": "Brief: what to test, TestFlight access, where reports go",
+      "what": "Screenshots: send.sgit.ai/open on an iPad, CI simulator file screens; next round",
       "who": "cl-1.ios.sgit@dinis gen 2 (session_018yvwtPgHi8SagU4ign1wRv)",
-      "since": "2026-12-11 22:35 UTC"
+      "since": "2026-12-11 22:38 UTC"
     }
   ],
   "outputs": "SovereignWebsite/AgileCell__App__SGit-iOS dev (path per cl-1.ios.sgit's brief)",
   "setup": "setup.json",
-  "updated": "2026-12-11 22:37 UTC"
+  "updated": "2026-12-11 22:38 UTC"
 }
