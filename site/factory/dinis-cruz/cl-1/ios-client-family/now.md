@@ -1,6 +1,6 @@
 # cl-1.ios.client.family@dinis gen 1: now
 
-Updated 2026-12-11 22:44 UTC.
+Updated 2026-12-11 22:45 UTC.
 
 Cost: used_tokens 0 at the last get_session read (2026-12-11 22:34 UTC; the reading lags the session), cost_usd not reported by get_session.
 
@@ -15,7 +15,7 @@ Cost: used_tokens 0 at the last get_session read (2026-12-11 22:34 UTC; the read
 - Still wanted: screens after "Download and decrypt" on a real iPad with a large file; CI simulator file screens.
 - JML joiner review: pass (Site__Agent__JML 9d8a94f). CF2 to CF4 with cl-1.maestro and the root's keeper, not blocking.
 - Brief received from cl-1.ios.sgit at 22:37 UTC: persona read of sending a 2 GB video to grandparents; no device, reports to research/clients/family/ in the cell repository or my area.
-- This home has no SessionStart "compact" hook: root owned by cl-1.audience-panel; cl-1.maestro asks it or cl-1.infra.
+- SessionStart compact hook in place at 4b51082 (cl-1.infra, IaC ef8f1cb).
 
 ## Persona (fictional)
 A privacy-minded family member who sends home videos to relatives. Cares that nobody else can see them, and that older relatives can open them without help.

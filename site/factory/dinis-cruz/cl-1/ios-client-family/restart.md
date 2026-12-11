@@ -7,7 +7,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 ## Open now (keep this block current)
 - JML joiner review: pass by cl-1.jml@dinis gen 6 (Site__Agent__JML 9d8a94f).
 - Brief (what to test, how to reach the app on TestFlight, where reports go) awaited from cl-1.ios.sgit@dinis gen 2 (https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv).
-- No SessionStart compact hook in this home yet: the root is cl-1.audience-panel's; cl-1.maestro asks it or cl-1.infra (JML CF4).
+- SessionStart compact hook in place at 4b51082 (cl-1.infra, IaC ef8f1cb).
 - CF2 to CF4 with cl-1.maestro and the root's keeper, not blocking.
 
 ## After every compaction

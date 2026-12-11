@@ -72,7 +72,7 @@
   "recycle_by": 600000,
   "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
   "mode": "recycle",
-  "compact_hook": "missing: this home has no .claude/settings.json SessionStart 'compact' hook; the repository root belongs to cl-1.audience-panel, so cl-1.maestro asks it or cl-1.infra (JML CF4, Site__Agent__JML 010025a)",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 4b51082 (seeded by cl-1.infra from SovereignWebsite__IaC ef8f1cb, org apply)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro@dinis"
@@ -105,5 +105,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T22:44Z"
+ "updated_at": "2026-12-11T22:45Z"
 }
