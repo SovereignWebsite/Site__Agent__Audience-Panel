@@ -10,7 +10,7 @@
     "bundle": "sha256:9ce0e2830d4a3fee",
     "signing": "sha256:0ec82a09ed633ec4"
   },
-  "state": "active: second persona read delivered (grandma opens the link); waiting for the next round",
+  "state": "active: UX round 2 answered (weekend bundle); waiting for the next round",
   "waiting_on": [
     {
       "what": "Evidence of the screens after Download and decrypt on a real iPad; CI simulator file screens; next round",
@@ -20,6 +20,6 @@
   ],
   "outputs": "SovereignWebsite/AgileCell__App__SGit-iOS dev (path per cl-1.ios.sgit's brief)",
   "setup": "setup.json",
-  "updated": "2026-12-11 22:45 UTC",
+  "updated": "2026-12-12 01:44 UTC",
   "jml": "pass, Site__Agent__JML 9d8a94f"
 }
