@@ -10,7 +10,7 @@
     "signing": "sha256:e2b1c7ae357a3ce3"
   },
   "key_commit": "8ba8525",
-  "state": "active: two reports pushed (c369936 latest); resting until the lead calls a third pass",
+  "state": "active: four answers in the cell (latest bbd559d); resting until the next round",
   "waiting_on": [
     {
       "what": "Answers to the reports' questions (first pass 2072606, second pass c369936); screenshots from CI",
@@ -18,7 +18,7 @@
       "since": "2026-12-11 22:43 UTC"
     }
   ],
-  "updated": "2026-12-11 22:45 UTC",
+  "updated": "2026-12-12 01:44 UTC",
   "jml": {
     "result": "pass",
     "record": "Site__Agent__JML dev 4acc9a4, site/factory/dinis-cruz/cl-1/licence/cl-1.ios.client.small-business/jml.json",

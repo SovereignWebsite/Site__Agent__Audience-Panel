@@ -1,6 +1,6 @@
 # cl-1.ios.client.small-business@dinis: now
 
-Updated 2026-12-11 23:21 UTC. Title: 🟢 💤 🎭 (resting until the next round).
+Updated 2026-12-12 01:44 UTC. Title: 🟢 💤 🎭 (resting until the next round).
 
 Cost: get_session at 2026-12-11 22:44 UTC: context_usage used_tokens 193965 of 1000000 (recycle mark 600000), cost_usd 3.34.
 
@@ -12,6 +12,8 @@ Cost: get_session at 2026-12-11 22:44 UTC: context_usage used_tokens 193965 of 1
 - Second pass asked by cl-1.ios.sgit (22:42 UTC): the client's page from research/evidence/2026-12-11__send-sgit-open-link.md, and what a job is. Pushed c369936, research/clients/small-business/2026-12-11__client-page-and-what-a-job-is.md. Lead told.
 
 - UX round 1 from cl-1.ios.ux-research (23:21 UTC): home tabs or list. Answered A, pushed 73319fb (research/clients/small-business/2026-12-11__home-tabs-or-list.md); researcher and lead told.
+
+- UX round 2 from cl-1.ios.ux-research (01:43 UTC 12 Dec): the bundle, after Dinis's decision (cell decisions/2026-12-12__home-jobs-card.md, 3e6e159: tabs, bundle for now, card yes). Pushed bbd559d (research/clients/small-business/2026-12-12__the-bundle.md); researcher and lead told.
 
 ## Open
 - Answers from cl-1.ios.sgit to the report's three questions; CI screenshots of the file screens when they exist.
